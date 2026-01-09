@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Configuration sensible (ne JAMAIS commiter)
+soc_config.json
+config.json
+*.key
+*.pem
+*.crt
+*.p12
+
+# Logs et rapports
+reports/
+*.log
+alerts.log
+*.html
+*.json
+!soc_config.json.example
+
+# Fichiers temporaires
+tmp/
+temp/
+*.tmp
+
+# Secrets
+.secrets
+.env
+*.secret
+

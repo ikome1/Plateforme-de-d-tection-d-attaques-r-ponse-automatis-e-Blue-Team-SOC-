@@ -1,0 +1,27 @@
+{
+  "log_files": {
+    "ssh": "/var/log/auth.log",
+    "apache": "/var/log/apache2/access.log",
+    "nginx": "/var/log/nginx/access.log",
+    "syslog": "/var/log/syslog"
+  },
+  "alert_file": "alerts.log",
+  "email": {
+    "enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "votre_email@gmail.com",
+    "password": "votre_mot_de_passe",
+    "from": "soc@example.com",
+    "to": "security@example.com"
+  },
+  "webhook": {
+    "enabled": false,
+    "url": "https://your-webhook-url.com/alert",
+    "headers": {
+      "Content-Type": "application/json",
+      "Authorization": "Bearer your-token"
+    }
+  }
+}
+
